@@ -260,6 +260,15 @@
     .close__tel { font-size: var(--v-t-lg); }
     .foot__more { display: none; }
   }
+  .workshop-photos { padding: clamp(36px, 7vw, 100px) var(--v-gutter); max-width: 76rem; margin-inline: auto; }
+  .workshop-photos h2 { margin: 0 0 1.25rem; }
+  .workshop-photos__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 3vw, 32px); }
+  .workshop-photos figure { margin: 0; min-width: 0; }
+  .workshop-photos img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+  .workshop-photos figcaption { margin-top: .55rem; }
+  .workshop-photos__source { margin-top: 1.25rem; }
+  .workshop-photos__source a { color: inherit; }
+  @media (max-width: 720px) { .workshop-photos__grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -441,6 +450,25 @@
     </section>
 
     <!-- 6 · ДЕЙСТВИЕ: записаться -->
+    <section class="workshop-photos" aria-labelledby="workshop-photos-title">
+      <h2 class="v-display" id="workshop-photos-title">Как выглядит AutoDone</h2>
+      <div class="workshop-photos__grid">
+        <figure>
+          <img src="assets/autodone-maps-entrance.webp" alt="Въезд в сервис AutoDone" width="604" height="500" loading="lazy" decoding="async">
+          <figcaption>Въезд в сервис</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/autodone-maps-garage.webp" alt="Ремонтный бокс AutoDone" width="750" height="500" loading="lazy" decoding="async">
+          <figcaption>Ремонтный бокс</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/autodone-maps-balancer.webp" alt="Балансировочный станок AutoDone" width="960" height="1280" loading="lazy" decoding="async">
+          <figcaption>Балансировочный станок</figcaption>
+        </figure>
+      </div>
+      <p class="workshop-photos__source">Фото из <a href="https://yandex.ru/maps/-/CXT9UJnw" target="_blank" rel="noopener">карточки AutoDone на Яндекс Картах</a>. Остальные изображения на сайте иллюстрируют услуги.</p>
+    </section>
+
     <section data-v-act="flow" data-v-drift="#16181c" id="zapis" aria-label="Записаться">
       <div class="close" data-v-spotlight>
         <div class="close__inner">
